@@ -69,7 +69,7 @@
 - `docs/README.md` 是唯一索引，每篇一行说明。
 - 新建前先找归属：已有文档容得下就并入；主题独立、会被单独查阅才新建。
 - 文件名用小写英文短横线。固定例外：`docs/PRODUCT.md`、`docs/DESIGN.md`、`docs/THREAT-MODEL.md`、`docs/VERIFY.md`，它们由其他 Skill 按这个名字读取，直接放在 `docs/` 下。
-- `README.md` 写：是什么、怎么运行、怎么测试、文档入口。
+- `README.md` 的写法见 [readme.md](readme.md)。
 - `AGENTS.md` 是 AI 约定的唯一原文，`CLAUDE.md` 只写一行 `@AGENTS.md`。只写结构、命令、必须遵守的规则和禁区，细节放 `docs/`；超过 200 行要精简。多子项目可在子目录另放一份，只写该子项目特有的。
 
 ## specs
