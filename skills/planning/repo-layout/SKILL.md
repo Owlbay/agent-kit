@@ -1,6 +1,6 @@
 ---
 name: repo-layout
-description: 新建仓库时定好目录结构，或检查、整理已有仓库：根目录杂乱、源码目录堆积、文档和 specs 到处放、worktree 只建不清。用户调用 /repo-layout（Codex 中为 $repo-layout），或要求初始化仓库、规范目录结构、整理根目录或工程目录时使用。只清死代码、更新过期文档用 maintain；重新设计模块接口用 spec。
+description: 新建仓库时定好目录结构，或检查、整理已有仓库：根目录杂乱、源码目录堆积、文档和 specs 到处放、worktree 只建不清。用户调用 /repo-layout（Codex 中为 $repo-layout），或要求初始化仓库、规范目录结构、整理根目录或工程目录、写或改 README 时使用。只清死代码、更新过期文档用 maintain；重新设计模块接口用 spec。
 argument-hint: "[目录] [--init | --check | --tidy | --worktrees]"
 ---
 
@@ -15,10 +15,11 @@ argument-hint: "[目录] [--init | --check | --tidy | --worktrees]"
 | `--tidy`      | 先给搬移清单，我同意后再搬                           |
 | `--worktrees` | 只盘点 worktree，列出哪些能清理；我同意后才删        |
 
-规则在三份文件里，用到哪份读哪份：
+规则在四份文件里，用到哪份读哪份：
 
 - [references/layout.md](references/layout.md)：根目录、文档、specs、命令。每次都读。
 - [references/source.md](references/source.md)：源码怎么分、何时拆。`--init` 和检查源码时读。
+- [references/readme.md](references/readme.md)：README 写什么、按什么顺序。`--init`、检查或改写 README 时读。
 - [references/tidy.md](references/tidy.md)：运行检查、搬移步骤、worktree 清理。除 `--init` 外都读。
 
 ## 原则
